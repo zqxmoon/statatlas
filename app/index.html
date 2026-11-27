@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatAtlas — Japan in Numbers</title>
+<meta name="description" content="Japan's key statistics in one place: population, economy, education, health and environment, with sources and years for every figure.">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark">S</span>
+      <span class="brand-name">StatAtlas</span>
+      <span class="brand-tag">Japan in numbers</span>
+    </a>
+    <nav class="main-nav" aria-label="Sections">
+      <a class="nav-link" href="#/">Overview</a>
+      <a class="nav-link" href="#/population">Population</a>
+      <a class="nav-link" href="#/economy">Economy</a>
+      <a class="nav-link" href="#/education">Education</a>
+      <a class="nav-link" href="#/health">Health</a>
+      <a class="nav-link" href="#/environment">Environment</a>
+      <a class="nav-link" href="#/regions">Regions</a>
+      <a class="nav-link" href="#/sources">Sources</a>
+    </nav>
+  </div>
+  <div class="search-strip">
+    <div class="search-box">
+      <label for="site-search" class="visually-hidden" style="position:absolute;left:-9999px">Search indicators</label>
+      <input id="site-search" type="search" placeholder="Search indicators — e.g. GDP, Tokyo, PISA" autocomplete="off" aria-label="Search indicators">
+      <div class="search-results" id="search-results" hidden></div>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="view" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>StatAtlas — an independent reference site. Not affiliated with any government or statistical agency.</span>
+    <span>Figures: Statistics Bureau of Japan · IMF · OECD · World Bank · JETRO · IEA</span>
+    <a href="#/sources">Sources &amp; methods</a>
+  </div>
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
